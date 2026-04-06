@@ -1,0 +1,11 @@
+id: sao-fu-rui
+name: 扫福瑞
+aliases:
+  - 扫福瑞是什么梗
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://search.bilibili.com/all?keyword=%E6%89%AB%E7%A6%8F%E7%91%9E
+why_it_matters: 已经有短视频解释内容，说明这个表达已经超出原始小圈层。
+triage_notes: 需要补圈层背景和具体使用场景。
+status: new

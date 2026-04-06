@@ -1,0 +1,48 @@
+id: ding-fu-xiong-da-kuai-pao
+name: 顶富熊大快跑
+aliases:
+  - 顶富还得玩熊大快跑
+status: observing
+first_seen_at: "2026-03-17"
+last_updated_at: "2026-04-06"
+platforms:
+  - bilibili
+summary: >
+  一个把低门槛对象夸张包装成“顶级富豪专属选择”的反差句式梗，核心笑点来自荒诞的身份错配。
+template_text: >
+  穷玩车，富玩表，顶富还得玩X快跑
+origin_story: >
+  当前能稳定看到的是围绕《熊大快跑》的大量套用和改写，以及解释型账号对该表达的专门讲解。
+  它更像一个句式迅速扩散的梗，而不是依赖单一原视频成立。
+usage_patterns:
+  - 用于把普通、过时或低门槛对象说成顶级选择
+  - 被改写成大量跨作品和跨圈层版本
+variants:
+  - 顶富还得玩牢英快保
+  - 顶富就玩蝙蝠快跑
+  - 顶富就玩摩尔快跑
+source_disputes:
+  - 当前更像是句式扩散，没有特别清晰的单一点源头。
+evidence:
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E9%A1%B6%E5%AF%8C%E7%86%8A%E5%A4%A7%E5%BF%AB%E8%B7%91
+    observed_at: "2026-04-06"
+    kind: spread
+    notes: 搜索页可见大量套用视频和改写版本，说明其已具备高模板复用性。
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91
+    observed_at: "2026-04-06"
+    kind: explainer
+    notes: 解释型账号“梗百科”在 2026-03-17 发布“顶富熊大快跑是啥梗？”。
+creative_hooks:
+  - 为什么“把土味对象说成顶奢选择”会形成稳定笑点
+  - 公式梗是如何在不同圈层间快速借壳传播的
+  - 一条句式梗什么时候会从玩笑变成平台通用模板
+risk_flags:
+  - copyright-sensitive
+tags:
+  - 公式梗
+  - 反差梗
+  - 游戏梗
+notes_for_maintainers: >
+  后续可单独整理它的高频替换位和跨圈层衍生版本。

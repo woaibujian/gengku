@@ -1,0 +1,44 @@
+id: socrates-vs-skeleton
+name: 苏格拉底与骷髅
+aliases:
+  - 骷髅VS苏格拉底
+status: observing
+first_seen_at: 2026-03-31
+last_updated_at: 2026-04-06
+summary: >
+  一个在短视频语境中被不断复述和二创的抽象梗表达，用户通常拿它来指代一种荒诞、
+  过度戏剧化或强行升格的对照感。
+template_text: >
+  如果XX是你的力量是啥梗？
+origin_story: >
+  目前更容易找到的是解释型和二次扩散内容，而不是稳定可确认的原始源头。
+  因此这个示例条目保留为 observing，提醒维护者继续补原始来源。
+usage_patterns:
+  - 用在对比感很强、但又明显过火的情境
+  - 用作评论区复读和标题党式借梗
+variants:
+  - 骷髅VS苏格拉底
+source_disputes:
+  - 当前公开可见资料更偏解释层，最早源头仍需继续补证
+evidence:
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91
+    observed_at: 2026-04-06
+    kind: explainer
+    notes: 搜索页可见解释型账号在 2026-03-31 发布相关内容
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97
+    observed_at: 2026-04-06
+    kind: search
+    notes: 搜索页可见多个账号围绕同一表达做解释和盘点
+creative_hooks:
+  - 为什么“越抽象越需要解释型账号”这件事本身就是内容机会
+  - 这个梗反映了怎样的短视频二创传播机制
+  - 如何把一个抽象梗翻译成圈外人能读懂的文章切口
+risk_flags:
+  - copyright-sensitive
+tags:
+  - 抽象
+  - 对照梗
+notes_for_maintainers: >
+  这是 starter 示例条目，不代表已经完成最终考证。正式入库前最好补更直接的原始来源。

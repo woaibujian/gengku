@@ -1,0 +1,20 @@
+- platform: bilibili
+  name: 梗指南
+  watch_priority: high
+  discovery_url: https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97
+  reason_to_watch: 头部解释型账号，更新频率高，适合验证“什么梗已经出圈”
+  notes: 更适合做二次验证和背景补全，不一定是最早来源
+
+- platform: bilibili
+  name: 梗百科
+  watch_priority: high
+  discovery_url: https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91
+  reason_to_watch: 头部解释型账号，适合补梗义、出处和变体
+  notes: 对“这个梗到底怎么解释”很有帮助
+
+- platform: bilibili
+  name: 网梗指南
+  watch_priority: medium
+  discovery_url: https://search.bilibili.com/all?keyword=%E7%BD%91%E6%A2%97%E6%8C%87%E5%8D%97
+  reason_to_watch: 体量较小，但更容易捕捉小圈层和抽象梗
+  notes: 适合作为早期信号源之一

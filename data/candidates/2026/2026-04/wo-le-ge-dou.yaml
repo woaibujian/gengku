@@ -1,0 +1,13 @@
+id: wo-le-ge-dou
+name: 我嘞个豆
+aliases:
+  - 我勒个豆
+  - 我嘞豆诶
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://www.douyin.com/shipin/7306526670591182858
+  - https://search.bilibili.com/all?keyword=%E6%88%91%E5%98%9E%E4%B8%AA%E8%B1%86
+why_it_matters: 抖音和 B 站都已经出现解释型内容与二次复读，具备固定口头禅和变体扩散特征。
+triage_notes: 已具备正式 entry 条件，保留 candidate 作为来源线索记录。
+status: promoted

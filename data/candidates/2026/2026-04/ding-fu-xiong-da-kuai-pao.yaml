@@ -1,0 +1,12 @@
+id: ding-fu-xiong-da-kuai-pao
+name: 顶富熊大快跑
+aliases:
+  - 顶富还得玩熊大快跑
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://search.bilibili.com/all?keyword=%E9%A1%B6%E5%AF%8C%E7%86%8A%E5%A4%A7%E5%BF%AB%E8%B7%91
+  - https://search.bilibili.com/all?keyword=%E6%A2%97%E7%99%BE%E7%A7%91
+why_it_matters: 已经形成稳定句式和大量套壳版本，适合代表“反差式顶奢包装”这类公式梗。
+triage_notes: 已具备正式 entry 条件。
+status: promoted

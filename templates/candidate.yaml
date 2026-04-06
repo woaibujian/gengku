@@ -1,0 +1,14 @@
+id: example-candidate-slug
+name: 示例候选梗
+aliases:
+  - 示例别名
+submitted_by: community
+submitted_at: "2026-04-06"
+source_urls:
+  - https://example.com/source-one
+why_it_matters: >
+  用一句话说明这个候选梗为什么值得进入候选池，例如已经出现稳定叫法、开始有多人复读、
+  或者正在形成固定句式。
+triage_notes: >
+  维护者记录初筛判断、补充来源、以及为什么暂时不升格为 entry。
+status: new

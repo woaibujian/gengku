@@ -1,0 +1,11 @@
+id: ru-guo-xx-shi-ni-de-li-liang
+name: 如果XX是你的力量
+aliases:
+  - 如果XX是你的力量是啥梗
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://search.bilibili.com/all?keyword=%E5%A6%82%E6%9E%9CXX%E6%98%AF%E4%BD%A0%E7%9A%84%E5%8A%9B%E9%87%8F
+why_it_matters: 明显是可套用的问句模板，具备强公式化扩散潜力。
+triage_notes: 适合后续补 template_text 和替换位规则。
+status: triaged

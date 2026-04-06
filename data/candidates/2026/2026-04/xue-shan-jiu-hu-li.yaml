@@ -1,0 +1,13 @@
+id: xue-shan-jiu-hu-li
+name: 雪山救狐狸
+aliases:
+  - 你是否在雪山救过一只狐狸
+  - 雪山酱板鸭
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://search.bilibili.com/all?keyword=%E9%9B%AA%E5%B1%B1%E6%95%91%E7%8B%90%E7%8B%B8
+  - https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97
+why_it_matters: 这是典型的多元宇宙扩散梗，原句、原版、二创和衍生剧情都很丰富。
+triage_notes: 已具备正式 entry 条件，但最早原始来源仍可继续补。
+status: promoted

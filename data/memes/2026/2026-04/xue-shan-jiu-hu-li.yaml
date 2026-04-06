@@ -1,0 +1,51 @@
+id: xue-shan-jiu-hu-li
+name: 雪山救狐狸
+aliases:
+  - 你是否在雪山救过一只狐狸
+  - 雪山酱板鸭
+status: observing
+first_seen_at: "2026-03-12"
+last_updated_at: "2026-04-06"
+platforms:
+  - bilibili
+summary: >
+  一个带强剧情感和提问句式的多元宇宙梗，原始设定很快被改写成大量版本，形成“原版 + 二创 + 反转版”并行扩散。
+template_text: >
+  你是否在雪山救过一只狐狸
+origin_story: >
+  当前公开可见内容中，最清晰的是解释层和原版搜索层：一边有人在追问“原版是什么”，另一边大量创作者快速做出
+  LPL 版、真人版、白狼版、酱板鸭版等衍生。它已经明显不只是一个单点视频，而是一个可复制叙事模板。
+usage_patterns:
+  - 用作戏剧化提问句
+  - 被替换主角、场景和结局进行套壳创作
+  - 通过“原版 / 多元宇宙 / 结局合集”继续拉长传播周期
+variants:
+  - 雪山酱板鸭
+  - 雪山救白狼
+  - 雪山救狐狸 LPL 版本
+  - 雪山救狐狸真人版
+source_disputes:
+  - 当前更容易找到解释层和原版搜索层，最早的单点源头仍可继续补证。
+evidence:
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E9%9B%AA%E5%B1%B1%E6%95%91%E7%8B%90%E7%8B%B8
+    observed_at: "2026-04-06"
+    kind: spread
+    notes: 搜索页同时出现原版、合集、真人版、LPL 版等多种衍生，显示模板化扩散已经形成。
+  - platform: bilibili
+    url: https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97
+    observed_at: "2026-04-06"
+    kind: explainer
+    notes: 解释型账号“梗指南”在 2026-03-18 发布“雪山救狐狸是什么梗？”。
+creative_hooks:
+  - 为什么 AI 剧情模板这么容易长成“多元宇宙梗”
+  - “原版焦虑”如何反过来推动一个梗继续爆
+  - 一个提问句式为什么比普通短梗更容易长尾传播
+risk_flags:
+  - copyright-sensitive
+tags:
+  - AI梗
+  - 多元宇宙
+  - 公式梗
+notes_for_maintainers: >
+  后续值得继续补最早原版来源，以及“雪山酱板鸭”等支线是否已经独立成次级梗。

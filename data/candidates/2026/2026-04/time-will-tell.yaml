@@ -1,0 +1,12 @@
+id: time-will-tell
+name: time will tell
+aliases:
+  - time will tell是什么梗
+submitted_by: maintainer-seed
+submitted_at: "2026-04-06"
+source_urls:
+  - https://search.bilibili.com/all?keyword=time+will+tell
+  - https://search.bilibili.com/all?keyword=%E6%A2%97%E6%8C%87%E5%8D%97
+why_it_matters: 英文短句梗被头部解释号专门讲，说明它已完成中文语境本地化传播。
+triage_notes: 符合项目边界 2，可作为“外网输入后本地化”的代表样本。
+status: triaged

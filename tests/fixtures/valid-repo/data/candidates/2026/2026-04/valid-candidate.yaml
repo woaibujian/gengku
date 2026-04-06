@@ -1,0 +1,11 @@
+id: valid-candidate
+name: 合法候选梗
+aliases:
+  - 候选别名
+submitted_by: community
+submitted_at: "2026-04-06"
+source_urls:
+  - https://example.com/candidate-source
+why_it_matters: 已经开始出现固定复读和解释内容。
+triage_notes: 待补更早来源。
+status: new

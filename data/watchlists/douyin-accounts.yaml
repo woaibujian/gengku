@@ -1,0 +1,27 @@
+- platform: douyin
+  name: 十万个梗百科
+  watch_priority: high
+  discovery_url: https://www.douyin.com/shipin/7306526670591182858
+  reason_to_watch: 头部梗解释账号，适合确认哪些梗已经形成大众传播
+  notes: 更像“规模化解释层”，不是所有梗的最早来源
+
+- platform: douyin
+  name: 痒痒盘梗
+  watch_priority: high
+  discovery_url: https://www.douyin.com/video/7449600550506745122
+  reason_to_watch: 稳定做“这是什么梗”内容，适合日常监测
+  notes: 可用于快速补条目摘要和用法
+
+- platform: douyin
+  name: 网梗指南
+  watch_priority: medium
+  discovery_url: https://www.douyin.com/video/7455286875243187475
+  reason_to_watch: 垂直定位明确，适合盯新梗解释
+  notes: 账号体量不大，但更适合作为新梗观察哨
+
+- platform: douyin
+  name: 梗学堂
+  watch_priority: medium
+  discovery_url: https://www.douyin.com/video/7468895850559851812
+  reason_to_watch: 可作为解释型补充样本
+  notes: 适合交叉验证同一梗是否已经被多账号解释

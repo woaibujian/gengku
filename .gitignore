@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+*.log
+*.tmp
+*.swp
+
+node_modules/
+dist/
+build/
+coverage/
+
+__pycache__/
+*.pyc

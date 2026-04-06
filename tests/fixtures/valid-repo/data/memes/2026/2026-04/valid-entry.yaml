@@ -1,0 +1,32 @@
+id: valid-entry
+name: 合法示例梗
+aliases:
+  - 合法别名
+status: verified
+first_seen_at: 2026-04-01
+last_updated_at: 2026-04-06
+platforms:
+  - bilibili
+summary: 一个合法的示例条目。
+template_text: 哈基X你这家伙
+origin_story: 起源说明。
+usage_patterns:
+  - 在评论区被反复引用
+variants:
+  - 哈基蒯你这家伙
+source_disputes:
+  - 有人认为最早由 A 带火，也有人认为是 B 的二创扩散
+evidence:
+  - platform: bilibili
+    url: https://example.com/video
+    observed_at: 2026-04-06
+    kind: origin
+    notes: 示例来源
+creative_hooks:
+  - 可以被写成传播观察
+risk_flags:
+  - copyright-sensitive
+tags:
+  - 抽象
+  - 公式梗
+notes_for_maintainers: 示例备注

@@ -1,0 +1,43 @@
+id: example-entry-slug
+name: 示例梗名称
+aliases:
+  - 别名一
+  - 别名二
+status: observing
+first_seen_at: 2026-04-06
+last_updated_at: 2026-04-06
+summary: >
+  用一句话解释这个梗是什么、为什么会被反复使用，以及圈外人第一次看到时最需要知道的信息。
+template_text: >
+  如果这是固定句式、公式梗或可套用结构，在这里写完整表达。
+origin_story: >
+  记录目前已知的来源、传播路径和语义变化。如果信息不完整，可以先写“待补充”。
+usage_patterns:
+  - 常见使用场景一
+  - 常见使用场景二
+variants:
+  - 变体一
+  - 变体二
+source_disputes:
+  - 关于来源或带火路径的争议说明
+evidence:
+  - platform: bilibili
+    url: https://example.com/origin
+    observed_at: 2026-04-06
+    kind: origin
+    notes: 早期传播或可能源头
+  - platform: douyin
+    url: https://example.com/explainer
+    observed_at: 2026-04-06
+    kind: explainer
+    notes: 解释型账号或整理型账号
+creative_hooks:
+  - 这个梗背后的时代情绪是什么
+  - 为什么这个梗适合被写成行业观察或人物观察
+risk_flags:
+  - copyright-sensitive
+tags:
+  - 抽象
+  - 公式梗
+notes_for_maintainers: >
+  如名称未稳定、来源未确认、是否已过气等，都可以先记在这里。

@@ -1,0 +1,56 @@
+name: Submit A Meme Lead
+description: Report a new meme lead for triage into the candidate pool.
+title: "[Candidate] "
+labels:
+  - candidate
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不需要懂 YAML。只要把你看到的线索说清楚就行。
+  - type: input
+    id: meme_name
+    attributes:
+      label: 这个梗叫什么？
+      description: 如果你不确定正式叫法，也可以写你最常见到的说法。
+      placeholder: 例如：我嘞个豆 / 哈基X公式 / 那咋了
+    validations:
+      required: true
+  - type: textarea
+    id: seen_where
+    attributes:
+      label: 你最早是在哪里看到的？
+      description: 平台、账号、评论区、群聊、二创视频都可以。
+      placeholder: 例如：抖音某视频评论区，B站某 up 的梗解释视频
+    validations:
+      required: true
+  - type: textarea
+    id: source_urls
+    attributes:
+      label: 相关链接
+      description: 贴 1 到 3 个链接，一行一个。
+      placeholder: |
+        https://example.com/1
+        https://example.com/2
+    validations:
+      required: true
+  - type: textarea
+    id: why_it_matters
+    attributes:
+      label: 你觉得它为什么值得收录？
+      description: 例如很多人复读、开始出现二创、已经有固定句式。
+      placeholder: 例如：最近在评论区和二创视频里出现很多次，感觉已经有固定梗义了。
+    validations:
+      required: true
+  - type: textarea
+    id: aliases
+    attributes:
+      label: 它还有别的叫法或变体吗？
+      description: 不确定也没关系。
+      placeholder: 例如：我类go、我嘞个豆精神大爆发、哈基蒯你这家伙
+  - type: textarea
+    id: spread_signal
+    attributes:
+      label: 你觉得它已经火了吗？
+      description: 说说你的判断依据。
+      placeholder: 例如：已经看到多个账号解释，评论区也有很多人在套用。
